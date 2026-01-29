@@ -1,0 +1,59 @@
+cmake:
+  application:
+    configuration-dir: /home/gogada/zephyrproject/zephyr/samples/subsys/usb/audio/headset_dmic_usb_mic1
+    source-dir: /home/gogada/zephyrproject/zephyr/samples/subsys/usb/audio/headset_dmic_usb_mic1
+  board:
+    name: xiao_ble
+    path:
+     - /home/gogada/zephyrproject/zephyr/boards/seeed/xiao_ble
+    qualifiers: nrf52840/sense
+    revision: 
+  devicetree:
+    bindings-dirs:
+     - /home/gogada/zephyrproject/zephyr/dts/bindings
+    files:
+     - /home/gogada/zephyrproject/zephyr/boards/seeed/xiao_ble/xiao_ble_nrf52840_sense.dts
+     - /home/gogada/zephyrproject/zephyr/samples/subsys/usb/audio/headset_dmic_usb_mic1/app.overlay
+    include-dirs:
+     - /home/gogada/zephyrproject/modules/hal/atmel/include
+     - /home/gogada/zephyrproject/modules/hal/gigadevice/include
+     - /home/gogada/zephyrproject/modules/hal/microchip/include
+     - /home/gogada/zephyrproject/modules/hal/microchip/dts
+     - /home/gogada/zephyrproject/modules/hal/nuvoton/dts
+     - /home/gogada/zephyrproject/modules/hal/nxp/dts
+     - /home/gogada/zephyrproject/modules/hal/stm32/dts
+     - /home/gogada/zephyrproject/zephyr/include
+     - /home/gogada/zephyrproject/zephyr/include/zephyr
+     - /home/gogada/zephyrproject/zephyr/dts/common
+     - /home/gogada/zephyrproject/zephyr/dts/x86
+     - /home/gogada/zephyrproject/zephyr/dts/xtensa
+     - /home/gogada/zephyrproject/zephyr/dts/sparc
+     - /home/gogada/zephyrproject/zephyr/dts/riscv
+     - /home/gogada/zephyrproject/zephyr/dts/posix
+     - /home/gogada/zephyrproject/zephyr/dts/nios2
+     - /home/gogada/zephyrproject/zephyr/dts/arm64
+     - /home/gogada/zephyrproject/zephyr/dts/arm
+     - /home/gogada/zephyrproject/zephyr/dts/arc
+     - /home/gogada/zephyrproject/zephyr/dts
+    user-files:
+     - /home/gogada/zephyrproject/zephyr/samples/subsys/usb/audio/headset_dmic_usb_mic1/app.overlay
+  kconfig:
+    files:
+     - /home/gogada/zephyrproject/zephyr/boards/seeed/xiao_ble/xiao_ble_nrf52840_sense_defconfig
+     - /home/gogada/zephyrproject/zephyr/samples/subsys/usb/audio/headset_dmic_usb_mic1/prj.conf
+    user-files:
+     - /home/gogada/zephyrproject/zephyr/samples/subsys/usb/audio/headset_dmic_usb_mic1/prj.conf
+  toolchain:
+    name: zephyr
+    path: /opt/zephyr-sdk
+  vendor-specific:
+    nordic:
+      svdfile: /home/gogada/zephyrproject/modules/hal/nordic/nrfx/mdk/nrf52840.svd
+  zephyr:
+    version: 4.1.99
+    zephyr-base: /home/gogada/zephyrproject/zephyr
+version: 0.1.0
+west:
+  command: /home/gogada/.local/bin/west build -b xiao_ble/nrf52840/sense -p always
+  topdir: /home/gogada/zephyrproject
+  version: 1.3.0

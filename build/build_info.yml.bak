@@ -1,0 +1,4 @@
+west:
+  command: /home/gogada/.local/bin/west build -b xiao_ble/nrf52840/sense -p always
+  topdir: /home/gogada/zephyrproject
+  version: 1.3.0
